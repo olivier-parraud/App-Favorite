@@ -1,0 +1,10 @@
+* { 
+Margin: 0;
+Padding: 0;
+Box-sizing: border-box; 
+}
+
+img {
+    width: 400px;
+    height: auto;
+}
